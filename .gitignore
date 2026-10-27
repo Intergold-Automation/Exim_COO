@@ -9,11 +9,6 @@ venv/
 env/
 .venv/
 
-# Ignore uploaded and generated Excel spreadsheets
-*.xlsx
-*.xlsm
-*.xls
-*.csv
 
 # Streamlit runtime & cache
 .streamlit/secrets.toml

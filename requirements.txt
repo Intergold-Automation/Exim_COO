@@ -5,3 +5,6 @@ openpyxl
 streamlit
 pdfminer.six 
 pandas
+xlrd 
+xlwt 
+xlutils
