@@ -79,7 +79,7 @@ with tab1:
 # TAB 2: EXCEL TO BULK UPLOAD FILE (H SAMUEL)
 # ==============================================================================
 with tab2:
-    st.subheader("COO - Generate  Bulk Upload File")
+    st.subheader("COO - Generate  Bulk Upload File of Sales")
     st.write("Upload File A (`Consolidated_Invoice_Summary.xlsx`) to map and export into the Bulk Upload template.")
 
     file_a = st.file_uploader(
